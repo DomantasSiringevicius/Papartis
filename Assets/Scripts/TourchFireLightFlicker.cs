@@ -28,6 +28,11 @@ public class TorchFireLightFlicker : MonoBehaviour
 
     void OnEnable()
     {
+        Relight();
+    }
+
+    public void Relight()
+    {
         timer = 0f;
         SecondsLeft = burnDuration;
         IsLit = true;
