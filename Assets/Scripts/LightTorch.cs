@@ -5,51 +5,58 @@ public class LightTorch : MonoBehaviour
 {
     [SerializeField] GameObject Fire;
     [SerializeField] AudioClip ignitionSound;
-    [SerializeField] float secondsToIgnite = 2f;
 
+    private const float RelightCooldown = 3f;
     private AudioSource audioSource;
-    private int fireSourcesTouching;
-    private float timeInFire;
+    private TorchFireLightFlicker fireFlicker;
+    private float nextRelightTime;
 
     void Awake()
     {
         audioSource = GetComponent<AudioSource>();
         audioSource.playOnAwake = false;
         audioSource.Stop();
-        Fire.SetActive(false);
-    }
 
-    void OnTriggerEnter(Collider other)
-    {
-        if (other.GetComponentInParent<FireSource>() != null)
+        if (Fire == null)
         {
-            fireSourcesTouching++;
-        }
-    }
-
-    void OnTriggerExit(Collider other)
-    {
-        if (other.GetComponentInParent<FireSource>() != null)
-        {
-            fireSourcesTouching = Mathf.Max(0, fireSourcesTouching - 1);
-        }
-    }
-
-    void Update()
-    {
-        if (Fire.activeSelf || fireSourcesTouching == 0)
-        {
-            timeInFire = 0f;
+            Debug.LogError("Torch fire is not assigned.", this);
+            enabled = false;
             return;
         }
 
-        timeInFire += Time.deltaTime;
+        fireFlicker = Fire.GetComponentInChildren<TorchFireLightFlicker>(true);
+        if (fireFlicker == null)
+        {
+            Debug.LogError("Torch fire needs a TorchFireLightFlicker component.", this);
+            enabled = false;
+            return;
+        }
 
-        if (timeInFire >= secondsToIgnite)
+        Fire.SetActive(false);
+    }
+
+    void OnTriggerStay(Collider other)
+    {
+        if (!enabled || Time.time < nextRelightTime || other.GetComponentInParent<FireSource>() == null)
+        {
+            return;
+        }
+
+        nextRelightTime = Time.time + RelightCooldown;
+
+        if (Fire.activeSelf)
+        {
+            fireFlicker.Relight();
+        }
+        else
         {
             Fire.SetActive(true);
-            audioSource.Play();
-            audioSource.PlayOneShot(ignitionSound);
         }
+
+        if (!audioSource.isPlaying)
+        {
+            audioSource.Play();
+        }
+        audioSource.PlayOneShot(ignitionSound);
     }
 }
