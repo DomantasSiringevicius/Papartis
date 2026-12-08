@@ -445,7 +445,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1741812206}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &8480960
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -677,7 +676,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 940621635}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &20859829
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -5801,7 +5799,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1431038553}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &53797175
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -13664,7 +13661,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 942415251}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &301480363
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -24137,7 +24133,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 659921020}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &371614468
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -25415,7 +25410,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 190763455}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &474420056
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -42969,7 +42963,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 884317760}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &740561933
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -43601,7 +43594,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1997217826}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!82 &796517560
 AudioSource:
   m_ObjectHideFlags: 0
@@ -54841,7 +54833,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 920780939}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &916965057
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -60058,7 +60049,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1708067512}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &931732019
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -71970,7 +71960,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1350804336}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1079481284
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -72700,7 +72689,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 2000710003}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1128542342
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -73383,7 +73371,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1297253971}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1179397393
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -73915,7 +73902,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 366280296}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1200034521
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -95399,7 +95385,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 2039826149}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1445386051
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -100858,7 +100843,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1669508539}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1506735910
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -101058,7 +101042,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 686029210}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1508317647
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -101398,7 +101381,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 33135133}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1515979335
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -119580,7 +119562,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1421369976}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1768529002
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -119800,6 +119781,75 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f2e54234007ec4543b62fd7788bcd725, type: 3}
+--- !u!1001 &1776068512
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.801
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.10010046
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.2436111
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3476499947573637210, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4284281026231544544, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
+      propertyPath: m_Name
+      value: Pillar_B
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d2670d0ea7d6e7f4cb7e6be1a5541d46, type: 3}
 --- !u!4 &1778487581 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 611070339242345589, guid: 6905bfb07dfcac5489e6daf8e7babe92, type: 3}
@@ -125417,7 +125467,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1478262009}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1860509088
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -125823,7 +125872,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1879538784}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &1867823283
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -148030,7 +148078,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 634313878}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &2100810158
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -148299,7 +148346,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Fire: {fileID: 1840222555}
   ignitionSound: {fileID: 8300000, guid: 449fe7f78e4c4fa4cb7164f10ca07790, type: 3}
-  secondsToIgnite: 2
 --- !u!54 &2103261844
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -154840,3 +154886,4 @@ SceneRoots:
   - {fileID: 725049608}
   - {fileID: 1485547246}
   - {fileID: 248471549}
+  - {fileID: 1776068512}
