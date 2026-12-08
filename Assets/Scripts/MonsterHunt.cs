@@ -21,6 +21,7 @@ public class MonsterHunt : MonoBehaviour
     [SerializeField, Min(0f)] float safeRadius = 4f;
     [SerializeField] string gameOverScene = "Opening screen";
     [SerializeField] AudioClip scream;
+    [SerializeField] AudioClip deathSound;
     [SerializeField] Material fadeMaterial;
     [SerializeField] float fadeDuration = 1.5f;
     [SerializeField] float blackScreenTime = 1f;
@@ -157,6 +158,8 @@ public class MonsterHunt : MonoBehaviour
         StopHunt();
         if (stunPrompt != null)
             stunPrompt.SetActive(true);
+        if (scream != null)
+            AudioSource.PlayClipAtPoint(scream, player.position);
     }
 
     void UpdateStun()
@@ -243,8 +246,8 @@ public class MonsterHunt : MonoBehaviour
 
     IEnumerator DeathSequence()
     {
-        if (scream != null)
-            AudioSource.PlayClipAtPoint(scream, player.position);
+        if (deathSound != null)
+            AudioSource.PlayClipAtPoint(deathSound, player.position);
 
         Material fade = CreateFadeScreen();
         Color color = Color.black;
