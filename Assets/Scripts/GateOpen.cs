@@ -8,7 +8,7 @@ public class GateOpen : MonoBehaviour
 {
     [SerializeField] float openAngle = 90f;
     [SerializeField] float openSpeed = 4f;
-    [SerializeField] float unlockZonePadding = 1.5f;
+   // [SerializeField] float unlockZonePadding = 1.5f;
 
     XRSimpleInteractable interactable;
     Transform hand;
@@ -26,9 +26,8 @@ public class GateOpen : MonoBehaviour
         interactable.selectExited.AddListener(OnRelease);
 
         closedRotation = transform.localRotation;
-        CreateUnlockZone();
     }
-
+/*
     void CreateUnlockZone()
     {
         Renderer[] renderers = GetComponentsInChildren<Renderer>();
@@ -45,7 +44,7 @@ public class GateOpen : MonoBehaviour
         box.isTrigger = true;
         box.size = bounds.size + Vector3.one * unlockZonePadding * 2f;
         zone.AddComponent<GateUnlockZone>().Gate = this;
-    }
+    }*/
 
     public void Unlock()
     {
