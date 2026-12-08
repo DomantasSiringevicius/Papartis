@@ -49641,6 +49641,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -8754732704436698354, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.040000003
@@ -49701,13 +49705,33 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4647141342323385520, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -3147823786476450392, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -1370711062324499327, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
       propertyPath: m_Name
       value: Flower Slot
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4110369224014143089, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6224999167828261016, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6802325318526825609, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
       propertyPath: m_Enabled
@@ -49716,6 +49740,10 @@ PrefabInstance:
     - target: {fileID: 7536277364989086949, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
       propertyPath: m_Enabled
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9040162396442793869, guid: 25d70eeb371b36242a3eedbbe15cc279, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -102348,6 +102376,10 @@ PrefabInstance:
     - target: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_Name
       value: Complete XR Origin Set Up Hands Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 8806329115733545877, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_TagString
