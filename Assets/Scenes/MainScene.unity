@@ -205,7 +205,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   openAngle: 90
   openSpeed: 4
-  unlockZonePadding: 1.5
 --- !u!114 &4633287
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -148037,6 +148036,7 @@ MonoBehaviour:
   safeRadius: 4
   gameOverScene: Opening screen
   scream: {fileID: 8300000, guid: 52d65439bc8fb6c4e96962549171968f, type: 3}
+  deathSound: {fileID: 8300000, guid: 23d868c5956e4b83b3efb92a0acbcf3f, type: 3}
   fadeMaterial: {fileID: 2100000, guid: e42abe4726c6efc4da9e5aca7b8a7c4f, type: 2}
   fadeDuration: 1.5
   blackScreenTime: 2
